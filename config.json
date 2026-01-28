@@ -1,0 +1,21 @@
+{
+  "token": "MTQyNTAzNjA1MzkzNjQ3NjE2MA.GfgOz3.Vu6gw9pIYMusIX--Gli_ajN-wgM9-fjg-xxl_o",
+  "prefix": "!",
+  "cooldown_seconds": 10,
+  "xp_per_hello": 5,
+  "enable_systems": {
+    "hello": true,
+    "xp": true,
+    "levels": true,
+    "history": true,
+    "logging": true
+  },
+  "rank_roles": {
+    "admin": [],
+    "moderator": []
+  },
+  "announce_messages": {
+    "hello": "🎉 {user} が **{count}回** ありがとうを達成！",
+    "level_up": "📊 {user} が **レベル {level}** に到達！"
+  }
+}
